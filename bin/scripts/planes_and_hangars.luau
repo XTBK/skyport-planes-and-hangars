@@ -145,3 +145,7 @@ vise.on_unload(function(reason: string)
     -- (on a reload the new version has the aircraft)
     if reason ~= "reload" or vise.hot == nil then pcall(garage.forget) end
 end)
+
+-- The Airlift mod delivers SKYPORT aircraft to a helipad or airfield near you. Its part for that comes with Airlift;
+-- without it, nothing happens.
+pcall(require, "skyport_airlift") -- Airlift
